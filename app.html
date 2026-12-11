@@ -28,7 +28,7 @@
 <body>
 <div class="card">
   <h1>NBA Trivia</h1>
-  <p class="sub">By Landon Malan — 10 questions about the Portland Trail Blazers, the Minnesota Timberwolves, and the NBA. Pick an answer, get instant feedback, and see your score at the end.</p>
+  <p class="sub">By Landon Malan — 10 questions about the NBA. Pick an answer, get instant feedback, and see your score at the end.</p>
   <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
   <p class="score-line"><span id="question-label">Question 1 of 10</span> &nbsp;|&nbsp; Score: <span id="score">0</span> / 10</p>
 
@@ -52,16 +52,16 @@
 </div>
 <script>
 const questions = [
-  { q: "Which city are the Portland Trail Blazers based in?", options: ["Portland, Oregon", "Seattle, Washington", "Denver, Colorado", "Sacramento, California"], answer: 0, fact: "The Blazers are Portland's team — Landon's hometown team." },
+  { q: "Which city are the Portland Trail Blazers based in?", options: ["Portland, Oregon", "Seattle, Washington", "Denver, Colorado", "Sacramento, California"], answer: 0, fact: "Landon's hometown is Portland, Oregon, and the Blazers are his favorite team." },
   { q: "Which city are the Minnesota Timberwolves based in?", options: ["St. Paul, Minnesota", "Minneapolis, Minnesota", "Milwaukee, Wisconsin", "Chicago, Illinois"], answer: 1, fact: "The Timberwolves play in Minneapolis, Minnesota." },
   { q: "How many players from each team are on the court at a time in the NBA?", options: ["4", "5", "6", "7"], answer: 1, fact: "Five players per team are on the court at a time." },
-  { q: "How many quarters are in a regular NBA game?", options: ["2", "3", "4", "5"], answer: 2, fact: "An NBA game has 4 quarters." },
-  { q: "How many points is a basket made from behind the 3-point line worth?", options: ["1", "2", "3", "4"], answer: 2, fact: "A shot from behind the 3-point line is worth 3 points." },
+  { q: "Is an NBA game divided into halves or quarters?", options: ["halves", "quarters"], answer: 1, fact: "An NBA game is divided into quarters." },
+  { q: "How many NBA championships have the Portland Trail Blazers won?", options: ["0", "1", "2", "3"], answer: 1, fact: "The Blazers won their only NBA championship in 1977." },
   { q: "How many points is a made free throw worth?", options: ["1", "2", "3", "0"], answer: 0, fact: "A free throw is worth 1 point." },
   { q: "How long is each quarter in an NBA game?", options: ["10 minutes", "12 minutes", "15 minutes", "20 minutes"], answer: 1, fact: "Each NBA quarter is 12 minutes long." },
   { q: "What does NBA stand for?", options: ["National Basketball Association", "North American Basketball Association", "National Basketball Alliance", "Northwest Basketball Association"], answer: 0, fact: "NBA stands for National Basketball Association." },
   { q: "Which conference do the Portland Trail Blazers play in?", options: ["Eastern Conference", "Western Conference", "Central Conference", "Pacific Conference"], answer: 1, fact: "The Blazers are in the Western Conference — as are the Timberwolves." },
-  { q: "What is the name of the Minnesota Timberwolves' home arena?", options: ["Moda Center", "Target Center", "Ball Arena", "Chase Center"], answer: 1, fact: "The Timberwolves play at Target Center in Minneapolis. The Blazers play at Moda Center in Portland." }
+  { q: "What is the name of the Trail Blazers' home arena?", options: ["Moda Center", "Target Center", "Ball Arena", "Chase Center"], answer: 0, fact: "The Blazers play at Moda Center in Portland. The Timberwolves play at Target Center in Minneapolis." }
 ];
 let current = 0, score = 0, answered = false;
 const qEl = document.getElementById('question');
