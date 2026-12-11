@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Landon Malan - My NBA Page</title>
+    <link rel="stylesheet" href="styles/scratch.css" />
+</head>
+<body id="top">
+    <div class="header-box">
+        <h1>The NBA — My Favorite League</h1>
+        <p>By Landon Malan, a Portland Trail Blazers and Minnesota Timberwolves fan</p>
+        <p><a href="#tableau">Jump to the Tableau graph</a> | <a href="#video">Jump to the video</a></p>
+    </div>
+
+    <div class="content-box">
+        <h2>Why I Love the NBA</h2>
+        <p>I grew up in Portland, Oregon, watching the Trail Blazers, and I also follow the Minnesota Timberwolves. I love playing tennis and watching basketball, and the NBA is the league I follow most. A game has 5 players on the court for each team, 4 quarters, and a 3-point line that makes every possession feel like it could change the game.</p>
+        <img class="nba-photo" src="images/basketball-hoop.jpg" alt="A basketball hoop seen from below" />
+        <p class="caption">Photo: "Angular Basketball Hoop" by MarkBuckawicki, Wikimedia Commons, CC0 public domain.</p>
+
+        <h2>My Top 5 NBA Things</h2>
+        <ol>
+            <li>The Portland Trail Blazers
+                <ul>
+                    <li>Based in Portland, Oregon — my hometown area</li>
+                    <li>The team I grew up watching</li>
+                    <li>Off to a 6-1 start in the video below</li>
+                </ul>
+            </li>
+            <li>The Minnesota Timberwolves
+                <ul>
+                    <li>Based in Minneapolis, Minnesota</li>
+                    <li>My second favorite team</li>
+                </ul>
+            </li>
+            <li>Big moments in the fourth quarter</li>
+            <li>Three-point shooting</li>
+            <li>Watching games with friends and family</li>
+        </ol>
+
+        <div class="highlight-box">
+            <strong>What makes a great NBA game?</strong> A close score late, great defense, and a crowd that is on its feet. That is why I would rather watch a tight game than a blowout — every possession matters.
+        </div>
+
+        <h2 id="video">Watch: Trail Blazers' 6-1 Start</h2>
+        <p>This is the NBA's official video of the Portland Trail Blazers' hot start to the season — top plays from their 6-1 start.</p>
+        <div class="video-box">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/5zEERUTUktM" title="Trail Blazers' 6-1 Start Has Been IMPRESSIVE | Top Plays Of The Season So Far" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p>Watch it on YouTube: <a href="https://www.youtube.com/watch?v=5zEERUTUktM">Trail Blazers' 6-1 Start Has Been IMPRESSIVE</a></p>
+
+        <h2 id="tableau">Compare NBA Players — Interactive Tableau Graph</h2>
+        <p>This is a live, interactive Tableau dashboard. Pick two players and a performance metric to compare them across their active NBA years. If the graph does not load here, open it directly on <a href="https://public.tableau.com/app/profile/apatsidis/viz/NBA_Player_Comparison/Dashboard1">Tableau Public: NBA Player Comparison</a>.</p>
+        <div class="tableauPlaceholder" id="viz1765400000000" style="position: relative">
+            <noscript><a href="https://public.tableau.com/app/profile/apatsidis/viz/NBA_Player_Comparison/Dashboard1"><img alt="NBA Player Comparison" src="https://public.tableau.com/static/images/NB/NBA_Player_Comparison/Dashboard1/1_rss.png" style="border: none" /></a></noscript>
+            <object class="tableauViz" style="display:none;">
+                <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+                <param name="embed_code_version" value="3" />
+                <param name="site_root" value="" />
+                <param name="name" value="NBA_Player_Comparison/Dashboard1" />
+                <param name="tabs" value="no" />
+                <param name="toolbar" value="yes" />
+                <param name="static_image" value="https://public.tableau.com/static/images/NB/NBA_Player_Comparison/Dashboard1/1.png" />
+                <param name="animate_transition" value="yes" />
+                <param name="display_static_image" value="yes" />
+                <param name="display_spinner" value="yes" />
+                <param name="display_overlay" value="yes" />
+                <param name="display_count" value="yes" />
+                <param name="language" value="en-US" />
+            </object>
+        </div>
+        <script type="text/javascript">
+            var divElement = document.getElementById('viz1765400000000');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            vizElement.style.width = '100%';
+            vizElement.style.height = '600px';
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+        <p class="caption">Interactive NBA player comparison dashboard by apatsidis on Tableau Public. Plots show the selected Performance Metric for the two selected players.</p>
+    </div>
+
+    <div class="content-box">
+        <h2>Test Yourself</h2>
+        <p>Think you know the NBA? Try the trivia game I built with AI: <a href="app.html">NBA Trivia — 10 Questions</a></p>
+        <p>It covers the Blazers, the Timberwolves, and general NBA facts, keeps score, and lets you play again.</p>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Back to Home / About Me</a> |
+        <a href="resume.html">My Résumé</a> |
+        <a href="app.html">NBA Trivia App</a> |
+        <a href="#top">Back to top</a>
+    </div>
+</body>
+</html>
