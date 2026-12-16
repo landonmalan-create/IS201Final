@@ -1,31 +1,19 @@
-/* Custom CSS 1 — Landon Malan's overrides for the Bootstrap pages.
-   Created from scratch for the IS 201 final project. This file is linked
-   AFTER the Bootstrap theme stylesheet (css/styles.css) in index.html
-   and resume.html, so these rules override the theme. The Bootstrap
-   theme file itself is NOT edited. */
-:root {
-    --bs-primary: #002e5d;
-    --bs-link-color: #002e5d;
-    --bs-link-hover-color: #001a36;
-    --bs-btn-bg: #002e5d;
-    --bs-btn-border-color: #002e5d;
-}
-
+/* Name: Landon Malan - Section: 001 - IS 201 */
 .bg-primary {
-    background-color: #002e5d !important;
+    background-color: #002e5d;
 }
 
 .text-primary {
-    color: #002e5d !important;
+    color: #002e5d;
 }
 
 .link-primary {
-    color: #002e5d !important;
+    color: #002e5d;
 }
 
 .link-primary:hover,
 .link-primary:focus {
-    color: #001a36 !important;
+    color: #001a36;
 }
 
 a {
@@ -37,29 +25,23 @@ a:hover {
 }
 
 .btn-primary {
-    --bs-btn-bg: #002e5d;
-    --bs-btn-border-color: #002e5d;
-    background-color: #002e5d !important;
-    border-color: #002e5d !important;
+    background-color: #002e5d;
+    border-color: #002e5d;
 }
 
 .btn-primary:hover {
-    background-color: #001a36 !important;
-    border-color: #001a36 !important;
+    background-color: #001a36;
+    border-color: #001a36;
 }
 
 .btn-outline-primary {
-    --bs-btn-color: #002e5d;
-    --bs-btn-border-color: #002e5d;
-    --bs-btn-hover-bg: #002e5d;
-    --bs-btn-hover-border-color: #002e5d;
-    color: #002e5d !important;
-    border-color: #002e5d !important;
+    color: #002e5d;
+    border-color: #002e5d;
 }
 
 .btn-outline-primary:hover {
-    background-color: #002e5d !important;
-    color: #ffffff !important;
+    background-color: #002e5d;
+    color: #ffffff;
 }
 
 .social-icons .social-icon:hover {
